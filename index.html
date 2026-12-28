@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>서머조 SummerJo</title>
+<meta name="description" content="서머조(SummerJo)는 대구에서 ASMR 힐링 게임 ASMRush를 만드는 1인 게임 개발사입니다.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c1a4a">
+<link rel="canonical" href="https://hsja3205.github.io/">
+<meta property="og:title" content="서머조 SummerJo">
+<meta property="og:description" content="대구에서 ASMR 힐링 게임 ASMRush를 만드는 1인 게임 개발사">
+<meta property="og:url" content="https://hsja3205.github.io/">
+<meta property="og:image" content="https://hsja3205.github.io/img/hero.webp">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+<style>
+/* 밤하늘 게임이라 밝은 화면·어두운 화면 모두 같은 색을 씁니다 */
+:root{color-scheme:dark;--night:#1c1a4a;--deep:#131235;--hill:#7067a4;--mist:#e9e4f7;--ink:#1c1a4a;--moon:#fff6df;--peach:#ffb79c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--night);color:var(--moon);font:17px/1.7 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{font-family:"Gowun Batang","Apple SD Gothic Neo",serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,44px)}
+p{margin:0;max-width:38em;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid var(--peach);outline-offset:4px;border-radius:4px}
+.in{width:min(1240px,100%);margin:auto;padding-inline:clamp(18px,4vw,48px)}
+img{display:block;max-width:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px;padding-block:8px}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+header nav{display:flex;gap:clamp(16px,3vw,32px)}
+header nav a:hover{text-decoration:underline}
+.name{font:700 20px/1 "Gowun Batang",serif}
+.hero img{width:100%;height:clamp(290px,38vw,600px);object-fit:cover;object-position:78% 100%}
+.intro{background:var(--hill);color:#fff;padding-block:clamp(28px,4vw,52px) clamp(40px,6vw,76px)}
+.intro .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 40px;align-items:end}
+.intro h1{font-size:clamp(44px,7vw,84px);line-height:1}
+.intro p{font-size:clamp(18px,2vw,22px);line-height:1.6;color:#fff}
+@media(max-width:640px){.intro .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="in">
+  <a class="name" href="#top">SummerJo</a>
+  <nav aria-label="메뉴"><a href="#game">게임</a><a href="#company">회사 정보</a><a href="#contact">문의</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><img src="img/hero.webp" width="2400" height="775" alt="보름달이 뜬 라벤더 언덕에 헤드폰을 쓴 요정 여덟 명이 나란히 앉아 있는 그림"></section>
+<section class="intro"><div class="in">
+  <h1>서머조</h1>
+  <p>대구에서 모바일 게임을 만드는 1인 개발사입니다. 지금은 귀가 편안해지는 ASMR 힐링 게임 ASMRush를 만들고 있습니다.</p>
+</div></section>
+
+<style>
+#game{padding-block:clamp(56px,8vw,104px) clamp(40px,5vw,64px)}
+#game .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+#game .two img{width:100%;height:auto;border-radius:20px}
+#game h2+p{margin-top:18px}
+#game p+p{margin-top:14px}
+.nums{display:flex;flex-wrap:wrap;gap:20px clamp(28px,4vw,52px);margin:32px 0 0}
+.nums div{display:flex;flex-direction:column-reverse}
+.nums dt{font-size:15px;line-height:1.4}
+.nums dd{margin:0;font:700 clamp(34px,4.4vw,48px)/1.1 "Gowun Batang",serif;color:var(--peach)}
+.state{margin-top:28px;padding-top:20px;border-top:1px solid #ffffff3d}
+@media(max-width:640px){#game .two{grid-template-columns:minmax(0,1fr)}#game .two img{width:min(100%,360px);margin-inline:auto}}
+.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(24px,3vw,36px)}
+.maps figure{margin:0;position:relative}
+.maps img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.maps figcaption{position:absolute;inset:auto 0 0;padding:32px clamp(12px,2vw,24px) 10px;font-size:clamp(15px,1.6vw,19px);background:linear-gradient(#13123500,#131235d9)}
+@media(max-width:640px){.maps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mapwrap{background:var(--deep);padding-top:clamp(40px,5vw,64px)}
+.mapwrap h3{font-size:clamp(22px,2.6vw,30px)}
+</style>
+<section id="game">
+  <div class="in two">
+    <img src="img/asmrush.webp" width="748" height="896" loading="lazy" alt="ASMRush 대표 그림. 헤드폰을 쓴 주인공이 달 모양 망치로 유리구슬을 부수고 요정들이 지켜보는 장면">
+    <div>
+      <h2>ASMRush</h2>
+      <p>하늘에서 천천히 떨어지는 유리병, 키캡, 슬라임을 요정과 함께 톡톡 부수는 게임입니다. 물건마다 어울리는 바삭하고 부드러운 소리가 납니다.</p>
+      <p>모든 캐릭터와 도구, 펫은 플레이로 열 수 있습니다. 쉬고 싶을 때는 점수가 없는 ASMR 감상 모드를 켜면 됩니다.</p>
+      <dl class="nums">
+        <div><dt>요정</dt><dd>8명</dd></div>
+        <div><dt>ASMR 도구</dt><dd>13가지</dd></div>
+        <div><dt>스테이지</dt><dd>45개</dd></div>
+      </dl>
+      <p class="state">아이폰과 안드로이드로 출시를 준비하고 있습니다.</p>
+    </div>
+  </div>
+</section>
+<section class="mapwrap" aria-labelledby="maps-title">
+  <div class="in"><h3 id="maps-title">부서지는 물건과 소리, 음악이 모두 다른 맵 6개</h3></div>
+  <div class="maps">
+    <figure><img src="img/map-space.webp" width="800" height="450" loading="lazy" alt="보름달과 별똥별이 있는 밤하늘"><figcaption>별빛 우주</figcaption></figure>
+    <figure><img src="img/map-keycap.webp" width="800" height="452" loading="lazy" alt="비 오는 창가의 따뜻한 책상"><figcaption>키캡 책상</figcaption></figure>
+    <figure><img src="img/map-slime.webp" width="800" height="452" loading="lazy" alt="반딧불이가 떠다니는 초록빛 밤"><figcaption>말랑 슬라임</figcaption></figure>
+    <figure><img src="img/map-glass.webp" width="800" height="452" loading="lazy" alt="유리 온실의 둥근 천장"><figcaption>유리 공방</figcaption></figure>
+    <figure><img src="img/map-soap.webp" width="800" height="452" loading="lazy" alt="거품이 떠다니는 욕실"><figcaption>거품 비누방</figcaption></figure>
+    <figure><img src="img/map-bakery.webp" width="800" height="452" loading="lazy" alt="전구가 켜진 밤의 빵집"><figcaption>달콤 과자점</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.info{background:var(--mist);color:var(--ink);padding-block:clamp(56px,7vw,96px)}
+.info .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,96px)}
+.info dl{margin:24px 0 0}
+.info dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid #1c1a4a33}
+.info dt{color:#534d85}
+.info dd{margin:0}
+.info h2+p{margin-top:24px}
+.mail{display:inline-block;margin-top:14px;font:700 clamp(20px,2.4vw,28px)/1.4 "Gowun Batang",serif}
+.links{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:0 24px}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.en{grid-column:1/-1;max-width:none;padding-top:28px;border-top:1px solid #1c1a4a33}
+@media(max-width:640px){.info .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);padding-block:24px;font-size:15px}
+</style>
+<div class="info"><div class="in">
+  <section id="company">
+    <h2>회사 정보</h2>
+    <dl>
+      <div><dt>상호</dt><dd>서머조 (SummerJo)</dd></div>
+      <div><dt>대표</dt><dd>홍성우</dd></div>
+      <div><dt>사업 내용</dt><dd>모바일 게임 개발과 서비스</dd></div>
+      <div><dt>개업일</dt><dd>2026년 12월 14일</dd></div>
+      <div><dt>소재지</dt><dd>대구광역시 달서구</dd></div>
+    </dl>
+  </section>
+  <section id="contact">
+    <h2>문의</h2>
+    <p>게임 문의와 협업 제안은 메일로 보내 주세요.</p>
+    <a class="mail" href="mailto:hswcg501@gmail.com">hswcg501@gmail.com</a>
+    <ul class="links">
+      <li><a href="https://hsja3205.github.io/asmrush-policy/">개인정보처리방침</a></li>
+      <li><a href="https://hsja3205.github.io/asmrush-policy/terms.html">이용약관</a></li>
+      <li><a href="https://hsja3205.github.io/asmrush-policy/support.html">고객 지원</a></li>
+    </ul>
+  </section>
+  <p class="en" lang="en">SummerJo is a one-person game studio in Daegu, South Korea. We are making ASMRush, a relaxing ASMR game for iPhone and Android. Contact: hswcg501@gmail.com</p>
+</div></div>
+</main>
+<footer><div class="in">© 2026 서머조 SummerJo</div></footer>
+</body>
+</html>
